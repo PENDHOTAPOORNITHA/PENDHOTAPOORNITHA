@@ -41,7 +41,7 @@
 | 🌾 [Fasal AI](https://github.com/PENDHOTAPOORNITHA/Fasal-AI) | AI-powered agricultural intelligence platform featuring crop insights, weather data and regional analytics |
 | 🎙️ [SumScribe](https://github.com/PENDHOTAPOORNITHA/Sumscribe) | AI-powered audio transcription and text summarization using Whisper and BART |
 | 💜 [InternMate](https://github.com/PENDHOTAPOORNITHA/InternMate) | Internship management platform designed to simplify the internship journey |
-| 🗣️ [Intelligent Speech Therapy](https://github.com/PENDHOTAPOORNITHA/Intelligent-Speech-Therapy) | AI-based speech therapy application focused on pronunciation and phoneme assessment |
+| 🗣️ [Intelligent Speech Therapy Platform](https://github.com/PENDHOTAPOORNITHA/intelligent-speech-therapy-platform.git) | AI-based speech therapy application focused on pronunciation and phoneme assessment |
 
 
 ### 📊 GitHub Statistics
