@@ -1,39 +1,31 @@
-# Pendhota Poornitha
+<p align="center">
+  <img src="assets/profile-header.svg" alt="Pendhota Poornitha — Applied AI &amp; Software Development" width="100%">
+</p>
 
-**Applied AI & Python Backend · Final-year CSE student · Class of 2027**
+I build AI applications and the software behind them, from APIs and data pipelines to interfaces people can use.
 
-I build AI-powered applications and the backend services behind them. My work spans document retrieval, speech processing, and multimodal AI, with an emphasis on making results easy to verify and act on.
+[**Portfolio**](https://pendhotapoornitha.vercel.app/) · [**All repositories**](https://github.com/PENDHOTAPOORNITHA?tab=repositories) · [**LinkedIn**](https://www.linkedin.com/in/pendhotapoornitha/)
 
-[**Portfolio**](https://pendhotapoornitha.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/pendhotapoornitha/) · [**Email**](mailto:pendhotapoornitha.1210@gmail.com)
+## Repositories
 
----
-
-## Featured projects
-
-| Project | What I built | Explore |
-| :--- | :--- | :--- |
-| **Marginalia** | A PDF research assistant that retrieves relevant passages and answers questions with clickable page citations. Uses Python, FastAPI, FAISS, and BM25. | [Live demo](https://marginalia.marginalia-demo.workers.dev/) · [Code](https://github.com/PENDHOTAPOORNITHA/marginalia-rag) |
-| **SumScribe** | A meeting assistant that turns recordings into searchable transcripts, decisions, and action items linked to the original audio. Built with Flask, Whisper, and Gemini. | [Live demo](https://sumscribe-app.onrender.com/) · [Code](https://github.com/PENDHOTAPOORNITHA/SumScribe-App) |
-| **Fasal AI** | A multilingual crop intelligence app that accepts text, photos, and voice in English, Hindi, and Telugu. It connects field observations with similar reports, regional alerts, and district hotspots. Built with TypeScript and Gemini. | [Live demo](https://fasal-ai-tan.vercel.app/) · [Code](https://github.com/PENDHOTAPOORNITHA/Fasal-AI) |
-
-## Experience
-
-**AI Intern · Complect Technologies**  
-Worked on PDF retrieval for a RAG system, focusing on document chunking, embeddings, and FAISS-based search.
-
-**Backend & NLP Intern · Infosys Springboard**  
-Contributed to an [intelligent speech therapy platform](https://github.com/PENDHOTAPOORNITHA/intelligent-speech-therapy-platform), working on Flask APIs and speech processing for pronunciation feedback and progress tracking.
-
-## Technical skills
-
-| Area | Tools and techniques |
+| Project | What to explore |
 | :--- | :--- |
-| **Languages** | Python, Java, JavaScript, TypeScript, SQL |
-| **Backend & data** | Flask, FastAPI, REST APIs, JWT, PostgreSQL, Git |
-| **Applied AI** | RAG, FAISS, BM25, Sentence Transformers, Whisper, Gemini, Hugging Face |
+| **§ [Marginalia](https://github.com/PENDHOTAPOORNITHA/marginalia-rag)** | Ask a PDF a question and open the page that supports the answer. See how keyword and vector retrieval work together. `Python` `FastAPI` `FAISS` `BM25` · [Live demo](https://marginalia.marginalia-demo.workers.dev/) |
+| **≋ [SumScribe](https://github.com/PENDHOTAPOORNITHA/SumScribe-App)** | Search meeting transcripts and jump from a decision or action item to the original recording. `Flask` `Whisper` `Gemini` · [Live demo](https://sumscribe-app.onrender.com/) |
+| **⌖ [Fasal AI](https://github.com/PENDHOTAPOORNITHA/Fasal-AI)** | Report crop observations by text, photo, or voice in English, Hindi, or Telugu. Explore similar reports and regional hotspots. `TypeScript` `Gemini` · [Live demo](https://fasal-ai-tan.vercel.app/) |
+| **↳ [Intelligent Speech Therapy Platform](https://github.com/PENDHOTAPOORNITHA/intelligent-speech-therapy-platform)** | My contributions to Flask APIs and speech processing for pronunciation feedback and progress tracking. `Flask` `PostgreSQL` `Speech NLP` |
 
-## Leadership & recognition
+<details>
+<summary><strong>More builds</strong></summary>
 
-- **4th place among 300+ teams** in an inter-college B2B competition
-- **Salesforce Certified Agentforce Specialist**
-- **Member, Computer Society of India (CSI)**
+- [InternMate](https://github.com/PENDHOTAPOORNITHA/InternMate) · Internship portal with CRUD workflows
+- [Wearable HealthGuard](https://github.com/PENDHOTAPOORNITHA/Wearable-HealthGuard) · Wearable health monitoring prototype
+- [Indhan Viksepaka](https://github.com/PENDHOTAPOORNITHA/Indhan-Viksepaka) · Hardware prototype and build documentation
+
+</details>
+
+## GitHub activity
+
+[![Recent GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=PENDHOTAPOORNITHA&bg_color=F5EFE3&color=442C32&line=823D50&point=467564&hide_border=true&hide_title=true)](https://github.com/PENDHOTAPOORNITHA#contribution-activity)
+
+[View my contribution calendar](https://github.com/PENDHOTAPOORNITHA#contribution-activity)
