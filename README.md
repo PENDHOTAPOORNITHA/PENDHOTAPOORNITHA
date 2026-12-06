@@ -1,57 +1,39 @@
+# Pendhota Poornitha
 
-<h1 align="center">Hi, I'm Poornitha 👋</h1>
+**Applied AI & Python Backend · Final-year CSE student · Class of 2027**
 
-<h3 align="center">
-  AI/ML Enthusiast | Python Developer | Full-Stack Developer
-</h3>
+I build AI-powered applications and the backend services behind them. My work spans document retrieval, speech processing, and multimodal AI, with an emphasis on making results easy to verify and act on.
 
-<p align="center">
-  Building practical solutions through code, AI and creativity.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/pendhotapoornitha">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:pendhotapoornitha.1210@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+[**Portfolio**](https://pendhotapoornitha.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/pendhotapoornitha/) · [**Email**](mailto:pendhotapoornitha.1210@gmail.com)
 
 ---
 
-### 💜 About Me
+## Featured projects
 
-- 🎓 Computer Science Engineering student
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 💻 Exploring Full-Stack Development and Data Structures & Algorithms
-- 🌱 Improving my skills in Python, Java and AI-powered applications
-- 🚀 Passionate about building projects that solve real-world problems
+| Project | What I built | Explore |
+| :--- | :--- | :--- |
+| **Marginalia** | A PDF research assistant that retrieves relevant passages and answers questions with clickable page citations. Uses Python, FastAPI, FAISS, and BM25. | [Live demo](https://marginalia.marginalia-demo.workers.dev/) · [Code](https://github.com/PENDHOTAPOORNITHA/marginalia-rag) |
+| **SumScribe** | A meeting assistant that turns recordings into searchable transcripts, decisions, and action items linked to the original audio. Built with Flask, Whisper, and Gemini. | [Live demo](https://sumscribe-app.onrender.com/) · [Code](https://github.com/PENDHOTAPOORNITHA/SumScribe-App) |
+| **Fasal AI** | A multilingual crop intelligence app that accepts text, photos, and voice in English, Hindi, and Telugu. It connects field observations with similar reports, regional alerts, and district hotspots. Built with TypeScript and Gemini. | [Live demo](https://fasal-ai-tan.vercel.app/) · [Code](https://github.com/PENDHOTAPOORNITHA/Fasal-AI) |
 
-### 🛠️ Tech Stack
+## Experience
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,html,css,js,react,spring,flask,mysql,git,github,vscode&theme=light" />
-</p>
+**AI Intern · Complect Technologies**  
+Worked on PDF retrieval for a RAG system, focusing on document chunking, embeddings, and FAISS-based search.
 
-### 🚀 Featured Projects
+**Backend & NLP Intern · Infosys Springboard**  
+Contributed to an [intelligent speech therapy platform](https://github.com/PENDHOTAPOORNITHA/intelligent-speech-therapy-platform), working on Flask APIs and speech processing for pronunciation feedback and progress tracking.
 
-| Project | Description |
-|---|---|
-| 🌾 [Fasal AI](https://github.com/PENDHOTAPOORNITHA/Fasal-AI) | AI-powered agricultural intelligence platform featuring crop insights, weather data and regional analytics |
-| 🎙️ [SumScribe](https://github.com/PENDHOTAPOORNITHA/Sumscribe) | AI-powered audio transcription and text summarization using Whisper and BART |
-| 💜 [InternMate](https://github.com/PENDHOTAPOORNITHA/InternMate) | Internship management platform designed to simplify the internship journey |
-| 🗣️ [Intelligent Speech Therapy Platform](https://github.com/PENDHOTAPOORNITHA/intelligent-speech-therapy-platform.git) | AI-based speech therapy application focused on pronunciation and phoneme assessment |
+## Technical skills
 
+| Area | Tools and techniques |
+| :--- | :--- |
+| **Languages** | Python, Java, JavaScript, TypeScript, SQL |
+| **Backend & data** | Flask, FastAPI, REST APIs, JWT, PostgreSQL, Git |
+| **Applied AI** | RAG, FAISS, BM25, Sentence Transformers, Whisper, Gemini, Hugging Face |
 
-### 📊 GitHub Statistics
+## Leadership & recognition
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=PENDHOTAPOORNITHA&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  ✨ Learning • Building • Improving ✨
-</p>
+- **4th place among 300+ teams** in an inter-college B2B competition
+- **Salesforce Certified Agentforce Specialist**
+- **Member, Computer Society of India (CSI)**
