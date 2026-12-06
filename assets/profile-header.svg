@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" aria-labelledby="title">
+  <title id="title">Pendhota Poornitha — Applied AI &amp; Software Development</title>
+
+  <defs>
+    <clipPath id="cover">
+      <rect width="960" height="310" rx="14"></rect>
+    </clipPath>
+
+    <clipPath id="folds">
+      <path d="M748 0H960V310H644Z"></path>
+    </clipPath>
+
+    <linearGradient id="light">
+      <stop offset="0" stop-color="#f4c8ae" stop-opacity="0"></stop>
+      <stop offset=".5" stop-color="#f4c8ae" stop-opacity=".25"></stop>
+      <stop offset="1" stop-color="#f4c8ae" stop-opacity="0"></stop>
+    </linearGradient>
+
+    <style>
+      .underline {
+        stroke-dasharray: 440;
+        animation: draw 1.9s cubic-bezier(.2,.7,.2,1) both;
+      }
+      .light { animation: sweep 7s ease-in-out infinite; }
+      @keyframes draw {
+        from { stroke-dashoffset: 440; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes sweep {
+        0%, 18% { transform: translateX(-150px); }
+        72%, 100% { transform: translateX(340px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .underline { animation: none; }
+        .light { display: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cover)">
+    <rect width="960" height="310" fill="#f5efe3"></rect>
+    <path d="M748 0H960V310H644Z" fill="#4d2a3b"></path>
+    <path d="M819 0H960V310H714Z" fill="#69364c"></path>
+    <path d="M886 0H960V310H784Z" fill="#85465a"></path>
+    <path d="M946 0H960V310H853Z" fill="#34574d"></path>
+    <path d="M748 0L644 310M819 0L714 310M886 0L784 310" fill="none" stroke="#edc1ad" stroke-opacity=".32"></path>
+
+    <g clip-path="url(#folds)">
+      <path class="light" d="M650 0H740L636 310H546Z" fill="url(#light)"></path>
+    </g>
+
+    <text x="54" y="60" fill="#85465a" font-family="monospace" font-size="17" letter-spacing="1.7">APPLIED AI &amp; SOFTWARE DEVELOPMENT</text>
+
+    <text x="49" y="151" fill="#33242d" font-family="Georgia, serif" font-size="82">Pendhota</text>
+
+    <text x="49" y="235" fill="#78394f" font-family="Georgia, serif" font-size="91" font-style="italic">Poornitha</text>
+
+    <path class="underline" d="M58 264C174 252 306 248 462 258" fill="none" stroke="#a66872" stroke-width="3" stroke-linecap="round"></path>
+  </g>
+</svg>
